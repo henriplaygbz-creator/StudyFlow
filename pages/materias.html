@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>StudyFlow - Matérias</title>
+
+    =
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/materias.css" />
+
+    =
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    =
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Menu lateral -->
+      <aside class="sidebar">
+        <h2>StudyFlow</h2>
+
+        <nav>
+          <ul>
+            <li>
+              <a href="../index.html">
+                <i class="fa-solid fa-house"></i>
+                Início
+              </a>
+            </li>
+
+            <li>
+              <a href="tarefas.html">
+                <i class="fa-solid fa-list-check"></i>
+                Tarefas
+              </a>
+            </li>
+
+            <li class="active">
+              <a href="materias.html">
+                <i class="fa-solid fa-book"></i>
+                Matérias
+              </a>
+            </li>
+
+            <li>
+              <a href="progresso.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Progresso
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Conteúdo principal -->
+      <main>
+        <h1>Minhas Matérias</h1>
+
+        <!-- Formulário -->
+        <section class="formulario">
+          <input id="nome" type="text" placeholder="Nome da matéria" />
+
+          <input id="cor" type="color" value="#2563eb" />
+
+          <select id="icone">
+            <option value="📚">📚 Livro</option>
+            <option value="📖">📖 Leitura</option>
+            <option value="🧮">🧮 Matemática</option>
+            <option value="🧪">🧪 Ciências</option>
+            <option value="🌎">🌎 Geografia</option>
+            <option value="💻">💻 Programação</option>
+            <option value="🎨">🎨 Artes</option>
+            <option value="📝">📝 Anotações</option>
+          </select>
+
+          <button id="btnSalvar">Adicionar</button>
+        </section>
+
+        <!-- Lista de matérias -->
+        <section id="listaMaterias">
+          <p class="sem-registros">Nenhuma matéria cadastrada.</p>
+        </section>
+      </main>
+    </div>
+
+    <!-- Controller -->
+    <script
+      type="module"
+      src="../app/controller/MateriasController.js"
+    ></script>
+  </body>
+</html>

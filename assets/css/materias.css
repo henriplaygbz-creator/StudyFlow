@@ -1,0 +1,87 @@
+.formulario {
+  display: grid;
+  grid-template-columns: 2fr 100px 120px auto;
+
+  gap: 15px;
+
+  margin: 30px 0;
+}
+
+.formulario input,
+.formulario select {
+  padding: 12px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+}
+
+.formulario button {
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.lista {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+
+  gap: 20px;
+}
+
+.cardMateria {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+
+  position: relative;
+
+  transition: 0.3s;
+}
+
+.cardMateria:hover {
+  transform: translateY(-5px);
+}
+
+.barra {
+  height: 10px;
+
+  border-radius: 20px;
+
+  margin-bottom: 15px;
+}
+
+.cardMateria h2 {
+  margin-bottom: 10px;
+}
+
+.cardMateria button {
+  margin-top: 20px;
+
+  width: 100%;
+
+  padding: 10px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  background: #ef4444;
+
+  color: white;
+}
